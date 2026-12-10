@@ -2,6 +2,12 @@
 
 A blog platform built with Python and the Django framework, designed to share technical blog posts on various topics.
 
+## Design proposals
+
+Start with the [delivery plan, product requirements and architecture decisions](docs/plan-produit.md). It maps each milestone to a proposed GitHub issue and describes the issue-first PR workflow.
+
+The following analyses are proposals, not implemented features: [Django, Rust or static publishing](docs/analyse-stack.md), [portfolio project selection](docs/selection-projets.md), and [editorial direction and reader journeys](docs/direction-editoriale.md).
+
 ## Features
 
 - Create and manage blog posts.
