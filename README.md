@@ -2,6 +2,12 @@
 
 A blog platform built with Python and the Django framework, designed to share technical blog posts on various topics.
 
+## Design proposals
+
+Start with the [delivery plan, product requirements and architecture decisions](docs/plan-produit.md). It maps each milestone to a proposed GitHub issue and describes the issue-first PR workflow.
+
+The following analyses are proposals, not implemented features: [Django, Rust or static publishing](docs/analyse-stack.md), [portfolio project selection](docs/selection-projets.md), and [editorial direction and reader journeys](docs/direction-editoriale.md).
+
 ## Features
 
 - Create and manage blog posts.
@@ -80,6 +86,8 @@ DB_PORT = '5432' # default postgres port
    ```
 
 ## Deployment
+
+> **Historical deployment instructions.** The previous EC2 deployment has been retired. Its GitHub Actions workflow is disabled, as is the Raspberry Pi deployment workflow. Neither is required for local development. Reassess the target and deployment procedure before re-enabling either workflow.
 
 Instead of running the application locally, you can deploy it using Docker and Docker-compose. To do so, follow these steps:
 
