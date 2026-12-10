@@ -8,3 +8,6 @@ __pycache__
 *.dockerignore
 Dockerfile.dev
 Dockerfile.prod
+
+# Local-only portfolio prototype
+preview/
