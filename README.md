@@ -87,6 +87,8 @@ DB_PORT = '5432' # default postgres port
 
 ## Deployment
 
+> **Historical deployment instructions.** The previous EC2 deployment has been retired. Its GitHub Actions workflow is disabled, as is the Raspberry Pi deployment workflow. Neither is required for local development. Reassess the target and deployment procedure before re-enabling either workflow.
+
 Instead of running the application locally, you can deploy it using Docker and Docker-compose. To do so, follow these steps:
 
    1. Install Docker and Docker Compose

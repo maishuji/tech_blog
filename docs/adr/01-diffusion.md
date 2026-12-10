@@ -6,6 +6,8 @@
 
 **Choix proposé.** Construire une version HTML/CSS à partir des seuls contenus destinés à la diffusion. Servir l’artefact sur un hôte HTTPS indépendant du Pi. Conserver les URL utiles et un artefact de repli vérifié. Le choix du générateur et de l’hébergeur reste ouvert jusqu’au test de prévisualisation, coût et restauration compris.
 
+**État opérationnel.** L’ancien déploiement EC2 a été retiré et est déprécié. Les workflows EC2 et Raspberry Pi sont désactivés sur GitHub ; Django CI reste active. Les instructions existantes sont historiques : une remise en ligne demandera une décision et une validation explicites.
+
 **Alternatives.** Un Django maintenu avec rendu serveur est préférable si l’édition web ou des comptes privés sont indispensables dès le lancement ; il impose exploitation et sauvegardes. Une réécriture Rust SSR reconstruirait des fonctions existantes sans bénéfice mesuré. Un générateur écrit en Rust reste compatible avec le choix statique, sans être une exigence.
 
 **Coût accepté.** Nouvelle livraison pour une correction, filtres prégénérés, pas de formulaire dynamique au lancement. Ne pas faire tourner deux chaînes éditoriales concurrentes. Si la reprise des données ou des URL échoue, rester en préproduction.
