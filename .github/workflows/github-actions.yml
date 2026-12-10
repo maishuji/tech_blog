@@ -24,20 +24,18 @@ jobs:
       - name: Build App Image
         run: docker build -f Dockerfile.dev -t django_app .
 
-      - name: Install Docker Compose
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y docker-compose
-          docker-compose --version  # Verify the installation
+      - name: Verify Docker Compose v2
+        run: docker compose version
 
       - name: Start Services with Docker Compose
-        run: docker-compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+        run: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
 
       - name: Run linter
-        run: docker-compose run --rm django pylint blog_heho/blog
+        run: docker compose -f docker-compose.yml -f docker-compose.dev.yml run --rm django pylint blog_heho/blog
 
       - name: Run tests with Docker Compose
-        run: docker-compose run --rm django python blog_heho/manage.py test
+        run: docker compose -f docker-compose.yml -f docker-compose.dev.yml run --rm django python blog_heho/manage.py test
 
       - name: Clean up Docker
-        run: docker-compose down
+        if: always()
+        run: docker compose -f docker-compose.yml -f docker-compose.dev.yml down
