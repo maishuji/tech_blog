@@ -12,7 +12,7 @@
 
 ## Jalons et portes de sortie
 
-1. **M0 — Cadrage.** Le propriétaire confirme une première preuve partageable et un contact public. Le mode de diffusion n’est pas à décider pour commencer. Sortie : PRD prioritaires revus, ADR acceptés ou amendés avec motif, ticket réel associé à la PR de cadrage.
+1. **M0 — Cadrage.** Le propriétaire confirme une première preuve partageable et un contact public. Le mode de diffusion n’est pas à décider pour commencer. Sortie : PRD prioritaires revus, ADR relus avec décision ou report motivé (ADR-01 peut rester proposé sans bloquer M1), ticket réel associé à la PR de cadrage.
 2. **M1 — Vitrine validée en local.** Préparer le contenu et le prototype en parallèle. Sortie : V1–V5 démontrés localement, avec des contenus autorisés à la diffusion. Aucun hébergement ni déploiement requis.
 3. **M2 — Publication maîtrisée.** Ajouter les parcours éditoriaux à la vitrine validée. Sortie : E1–E5 démontrés, y compris retrait et contrôle de l’artefact final. Si l’accès authentifié est demandé, ouvrir un ADR distinct ; ne pas substituer une URL non listée.
 4. **M3 — Pilote de dépêches.** Commencer seulement quand l’approbation manuelle fonctionne. Sortie : D1–D4 démontrés et décision écrite de conserver, modifier ou arrêter le pilote ; décider de l’arrêter est un résultat valide.
