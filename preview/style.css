@@ -1,0 +1,22 @@
+body {
+  margin: 0 auto;
+  padding: 1.25rem;
+  max-width: 42rem;
+  font: 1.125rem/1.6 system-ui, sans-serif;
+  color: #172333;
+  background: #f8fafc;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #aeb9c4;
+  padding-bottom: 0.75rem;
+}
+
+h1, h2 { line-height: 1.2; }
+a { color: #154e87; }
+a[aria-current="page"] { font-weight: bold; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
