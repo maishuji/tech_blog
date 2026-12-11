@@ -59,3 +59,27 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 .evidence > :last-child { margin-bottom: 0; }
 .evidence ul { padding-inline-start: 1.3em; }
 .contact-card { width: fit-content; max-width: 100%; }
+
+.proof-flow { margin-top: clamp(1.5rem, 4vw, 3rem); }
+
+.proof-flow ol {
+  display: grid;
+  gap: 1rem;
+  padding-inline-start: 1.65rem;
+}
+
+.proof-flow li {
+  min-width: 0;
+  padding: .8rem 1rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  background: #e8f0e9;
+}
+
+.proof-flow li::marker { color: var(--accent); font-weight: 750; }
+.proof-flow li > * { display: block; }
+.proof-flow li strong { margin: .25rem 0; }
+
+@media (min-width: 52rem) {
+  .proof-flow ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+}
