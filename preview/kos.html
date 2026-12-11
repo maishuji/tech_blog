@@ -14,12 +14,26 @@
   <main>
     <p class="eyebrow">Étude de cas · Outillage Dreamcast</p>
     <h1>De quelles sources vient cette image de compilation ?</h1>
-    <p>Une étiquette Docker peut changer. Pour comprendre un écart entre deux compilations, il faut savoir quelles sources étaient réellement présentes dans chaque image.</p>
-    <h2>Ma contribution</h2>
-    <p>Je développe des outils qui facilitent la compilation sur Dreamcast avec KallistiOS (KOS). Ma contribution porte sur l’outillage autour de KallistiOS, pas sur KallistiOS lui-même : la chaîne de build consigne les révisions des sources dans un manifeste. L’outil lit ce manifeste à partir de l’identifiant de l’image produite, plutôt que de rechercher ce que désigne son étiquette après coup.</p>
-    <h2>Résultat et limite</h2>
-    <p>Dans une même image locale, le manifeste a été lu et l’exemple <code>hello</code> a été compilé en exécutable ELF 32 bits SuperH, sans réseau. Cela ne démontre ni une reconstruction bit à bit ni le fonctionnement sur console.</p>
-    <p><a class="action" href="https://github.com/maishuji/tech_blog/blob/60169740310baa15d282f4140246d2221736700b/docs/fiche-provenance-build-kos.md">Lire la fiche technique et les preuves sur GitHub</a></p>
+    <p class="lead">Une étiquette Docker peut changer. Le manifeste permet de retrouver les versions du code observées dans une image précise.</p>
+    <div class="case-grid">
+      <section aria-labelledby="contribution">
+        <p class="eyebrow">Le choix de conception</p>
+        <h2 id="contribution">Ma contribution</h2>
+        <p>Je développe des outils qui facilitent la compilation sur Dreamcast avec KallistiOS (KOS). Ma contribution porte sur l’outillage, pas sur KallistiOS lui-même.</p>
+        <p>La chaîne de compilation écrit les révisions des sources dans un manifeste. Pour le relire, l’outil utilise l’identifiant de l’image produite, plutôt que de rechercher ce que désigne son étiquette après coup.</p>
+      </section>
+      <section class="evidence" aria-labelledby="result">
+        <p class="eyebrow">Essai local, hors réseau</p>
+        <h2 id="result">La preuve</h2>
+        <ul>
+          <li>Manifeste lu dans l’image de test.</li>
+          <li>Exemple <code>hello</code> compilé dans la même image.</li>
+          <li>Format vérifié : ELF 32 bits SuperH.</li>
+        </ul>
+        <p><strong>Limite :</strong> ni reconstruction bit à bit ni exécution sur console vérifiée.</p>
+        <p><a class="action" href="https://github.com/maishuji/tech_blog/blob/60169740310baa15d282f4140246d2221736700b/docs/fiche-provenance-build-kos.md">Consulter la fiche technique sur GitHub</a></p>
+      </section>
+    </div>
     <p><a href="contact.html">Aller à la page de contact</a></p>
   </main>
 </body>

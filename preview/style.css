@@ -35,3 +35,27 @@ p { max-width: 64ch; }
 a { color: var(--accent); text-underline-offset: .2em; }
 .action { display: inline-block; padding: .35em .65em; border: 1px solid currentColor; font-weight: 700; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+
+.case-grid {
+  display: grid;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  margin: clamp(1.5rem, 4vw, 3rem) 0;
+  align-items: start;
+}
+
+@media (min-width: 52rem) {
+  .case-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+
+.evidence {
+  box-sizing: border-box;
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  background: #e8f0e9;
+}
+
+.evidence > :first-child { margin-top: 0; }
+.evidence > :last-child { margin-bottom: 0; }
+.evidence ul { padding-inline-start: 1.3em; }
+.contact-card { width: fit-content; max-width: 100%; }
