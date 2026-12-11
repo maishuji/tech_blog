@@ -1,22 +1,37 @@
+:root {
+  color-scheme: light;
+  --ink: #172923;
+  --muted: #435b51;
+  --accent: #145647;
+  --paper: #f7f6f0;
+  --line: #c3d0c8;
+}
+
 body {
   margin: 0 auto;
-  padding: 1.25rem;
-  max-width: 42rem;
-  font: 1.125rem/1.6 system-ui, sans-serif;
-  color: #172333;
-  background: #f8fafc;
+  max-width: 62rem;
+  padding: 0 clamp(1rem, 5vw, 3rem) 4rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.65 system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
 
-nav {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-  border-bottom: 1px solid #aeb9c4;
-  padding-bottom: 0.75rem;
-}
-
-h1, h2 { line-height: 1.2; }
-a { color: #154e87; }
-a[aria-current="page"] { font-weight: bold; }
+.topbar, nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+.topbar { justify-content: space-between; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.brand { padding: .2rem .55rem; background: var(--accent); color: white; font-weight: 750; }
+nav a { display: inline-block; padding: .35rem 0; }
+nav a[aria-current="page"] { font-weight: 750; text-decoration-thickness: .14em; }
+main { padding-top: clamp(2rem, 7vw, 5rem); }
+.eyebrow { color: var(--accent); font-size: .84rem; font-weight: 750; text-transform: uppercase; letter-spacing: .07em; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.13; text-wrap: balance; }
+h1 { margin: .2em 0; max-width: 18ch; font-size: clamp(2.4rem, 7vw, 4.7rem); }
+h2 { margin: .35em 0; max-width: 32ch; font-size: clamp(1.6rem, 4vw, 2.45rem); }
+p { max-width: 64ch; }
+.lead { color: var(--muted); font-size: clamp(1.15rem, 2.5vw, 1.5rem); }
+.featured { box-sizing: border-box; margin-top: clamp(2rem, 6vw, 4rem); padding: clamp(1rem, 4vw, 2.6rem); border: 1px solid var(--line); border-top: 4px solid var(--accent); background: #e8f0e9; }
+.featured > :first-child { margin-top: 0; }
+.featured > :last-child { margin-bottom: 0; }
+a { color: var(--accent); text-underline-offset: .2em; }
+.action { display: inline-block; padding: .35em .65em; border: 1px solid currentColor; font-weight: 700; }
 a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }

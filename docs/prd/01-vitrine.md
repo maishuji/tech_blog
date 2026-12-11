@@ -15,3 +15,5 @@ Statut : proposé. Responsable de la recette : propriétaire du site. [Plan et t
 | V5 | Depuis une copie propre, rejouer la procédure locale et vérifier tous les liens du parcours, dont les preuves publiques. Consigner les écarts et, si nécessaire, les URL historiques à traiter lors d’une future mise en ligne. |
 
 **Hors V1 :** recherche plein texte, commentaires, espace membre, formulaire SMTP et réécriture du backend. Un moyen de contact public choisi par l’auteur suffit. Le déploiement, le domaine, HTTPS, les redirections en production et le retour arrière relèvent d’un futur jalon ; ils ne sont pas requis pour la recette locale.
+
+**Langue :** prévoir au minimum une version anglaise des pages de la vitrine. La traduction et son contrôle éditorial feront l’objet d’une tranche séparée ; ils ne bloquent pas la première itération visuelle locale.
