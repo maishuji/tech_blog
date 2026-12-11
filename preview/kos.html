@@ -15,6 +15,26 @@
     <p class="eyebrow">Étude de cas · Outillage Dreamcast</p>
     <h1>De quelles sources vient cette image de compilation ?</h1>
     <p class="lead">Une étiquette Docker peut changer. Le manifeste permet de retrouver les versions du code observées dans une image précise.</p>
+    <section class="proof-flow" aria-labelledby="proof-flow-title">
+      <h2 id="proof-flow-title">De l’image au résultat</h2>
+      <ol>
+        <li>
+          <span class="eyebrow">Construction · mécanisme</span>
+          <strong>Consigner les révisions</strong>
+          <span>La chaîne de build inscrit les révisions observées dans un fichier embarqué : le manifeste.</span>
+        </li>
+        <li>
+          <span class="eyebrow">Inspection · essai local</span>
+          <strong>Lire le manifeste</strong>
+          <span>Un conteneur lancé à partir d’une image de test déjà disponible permet de lire ce fichier.</span>
+        </li>
+        <li>
+          <span class="eyebrow">Compilation · essai local</span>
+          <strong>Vérifier la cible</strong>
+          <span>Dans le même conteneur, l’exemple <code>hello</code> est compilé et le format du binaire est vérifié.</span>
+        </li>
+      </ol>
+    </section>
     <div class="case-grid">
       <section aria-labelledby="contribution">
         <p class="eyebrow">Le choix de conception</p>
