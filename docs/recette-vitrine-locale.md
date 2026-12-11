@@ -8,7 +8,7 @@ Prototype `57f6fa5` servi sur la boucle locale. Chromium `144.0.7559.96` en mode
 
 | Contrôle | 360 × 800 | 1280 × 800 |
 | --- | --- | --- |
-| Parcours accueil → projet KOS → contact via les liens au clavier | Réussi | Réussi |
+| Parcours accueil → outillage Dreamcast → contact via les liens au clavier | Réussi | Réussi |
 | Focus visible sur les liens atteints | Réussi | Réussi |
 | Aucun débordement horizontal de la page, sur les trois écrans | Réussi | Réussi |
 
