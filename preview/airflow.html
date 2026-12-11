@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consolidation de données avec Airflow — Quentin Cartier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <span class="brand" aria-hidden="true">QC</span>
+    <nav aria-label="Navigation principale"><a href="index.html">Accueil</a> <a href="kos.html">Outillage Dreamcast</a> <a href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <p class="eyebrow">Étude de cas · Ingénierie des données</p>
+    <h1>Consolider des données de péage sans décaler les lignes</h1>
+    <p class="lead">Un fichier incomplet peut fausser le rapprochement des enregistrements si la consolidation associe les lignes par position.</p>
+    <div class="case-grid">
+      <section aria-labelledby="approach">
+        <p class="eyebrow">Le choix de conception</p>
+        <h2 id="approach">Vérifier avant de fusionner</h2>
+        <p>Dans cet exercice de formation, j’ai travaillé sur un pipeline Airflow qui extrait des données de fichiers CSV, TSV et à largeur fixe. Avant de combiner les lignes, il refuse les entrées qui ne contiennent pas le même nombre de lignes.</p>
+        <p>Ce contrôle détecte une différence de longueur. Il ne prouve pas que deux lignes de même position correspondent au même véhicule si un fichier a été réordonné.</p>
+      </section>
+      <section class="evidence" aria-labelledby="tests">
+        <p class="eyebrow">Données d’exemple</p>
+        <h2 id="tests">Ce que les tests vérifient</h2>
+        <ul>
+          <li><a href="https://github.com/maishuji/airflow-highway-traffic-data-consolidation/blob/f4936ab/tests/test_pipeline_smoke.py">Deux enregistrements suivis jusqu’à la sortie attendue</a>.</li>
+          <li><a href="https://github.com/maishuji/airflow-highway-traffic-data-consolidation/blob/f4936ab/tests/test_shell_transformations.py">Un fichier d’une ligne face à deux fichiers de deux lignes est rejeté</a>.</li>
+        </ul>
+        <p><strong>Limite :</strong> ces tests ne mesurent ni la tenue en charge ni la reprise sur un ordonnanceur en production.</p>
+      </section>
+    </div>
+    <p><a href="contact.html">Aller à la page de contact</a></p>
+  </main>
+</body>
+</html>
