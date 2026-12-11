@@ -83,3 +83,13 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
 @media (min-width: 52rem) {
   .proof-flow ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 }
+
+.project-list { margin-top: clamp(2rem, 6vw, 4rem); scroll-margin-top: 1rem; }
+.project-list .featured { margin-top: 1rem; }
+.project-list h3 {
+  margin: .35em 0;
+  max-width: 32ch;
+  font: bold clamp(1.45rem, 3.5vw, 2.15rem)/1.18 Georgia, serif;
+  text-wrap: balance;
+}
+.project-list:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
