@@ -7,16 +7,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
+  <header class="topbar">
+    <span class="brand" aria-hidden="true">QC</span>
     <nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a> <a href="kos.html">Outillage Dreamcast</a> <a href="contact.html">Contact</a></nav>
   </header>
   <main>
-    <h1>Quentin Cartier</h1>
-    <p>Ingénierie logicielle, Linux et outillage développeur.</p>
-    <p>Je conçois et documente des outils pour que d’autres développeurs puissent comprendre leur fonctionnement, vérifier leurs résultats et les reprendre.</p>
-    <h2>Projet sélectionné</h2>
-    <p><a href="kos.html">Retrouver les sources d’une image de compilation</a></p>
-    <p>Des outils pour faciliter la compilation de jeux et d’applications Dreamcast avec KallistiOS, et identifier les sources utilisées dans chaque image Docker.</p>
+    <section class="hero" aria-labelledby="profile-title">
+      <p class="eyebrow">Ingénierie logicielle</p>
+      <h1 id="profile-title">Quentin Cartier</h1>
+      <p class="lead">Linux, plateformes et outillage développeur.</p>
+      <p>Je conçois et documente des outils pour que d’autres développeurs puissent comprendre leur fonctionnement, vérifier leurs résultats et les reprendre.</p>
+    </section>
+    <section class="featured" aria-labelledby="project-title">
+      <p class="eyebrow">Projet sélectionné · Outillage Dreamcast</p>
+      <h2 id="project-title">Savoir quelles versions du code ont servi à compiler</h2>
+      <p>Des outils pour faciliter la compilation de jeux et d’applications Dreamcast avec KallistiOS. Un manifeste dans l’image Docker indique quelles révisions des sources ont été observées.</p>
+      <p><a class="action" href="kos.html">Voir l’étude de cas <span aria-hidden="true">→</span></a></p>
+    </section>
   </main>
 </body>
 </html>
