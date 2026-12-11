@@ -22,4 +22,4 @@ Sans présenter le site au préalable, donner l’adresse de prévisualisation �
 2. Quel problème la fiche KOS explique-t-elle, et où peut-on vérifier la preuve ?
 3. Comment prendrait-elle contact ?
 
-Consigner les réponses, les hésitations et le premier écran où la personne bloque. Corriger les écarts et refaire la vérification si le parcours change. **V1 reste ouvert** tant que cet essai n’a pas eu lieu et que le propriétaire n’a pas confirmé le canal public de contact. Ne publier aucune coordonnée par défaut.
+Consigner les réponses, les hésitations et le premier écran où la personne bloque. Corriger les écarts et refaire la vérification si le parcours change. **V1 reste ouvert** tant que cet essai n’a pas eu lieu. Le propriétaire a choisi l’e-mail comme canal public. LinkedIn est reporté et n’est pas requis pour la recette.
