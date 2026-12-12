@@ -93,3 +93,13 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
   text-wrap: balance;
 }
 .project-list:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+.practice { margin-top: clamp(2rem, 6vw, 4rem); }
+.practice dl { display: grid; gap: 1.25rem; }
+.practice dl > div { border-top: 1px solid var(--line); padding-top: .8rem; }
+.practice dt { font-weight: 750; }
+.practice dd { margin: .35rem 0 0; color: var(--muted); }
+
+@media (min-width: 52rem) {
+  .practice dl { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
