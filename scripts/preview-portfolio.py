@@ -7,7 +7,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 
-REQUIRED_FILES = ("index.html", "kos.html", "airflow.html", "contact.html", "style.css")
+REQUIRED_FILES = ("index.html", "kos.html", "airflow.html", "contact.html", "style.css", "stack.svg")
 
 
 def main():

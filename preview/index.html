@@ -6,31 +6,35 @@
   <title>Quentin Cartier — Ingénierie logicielle</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="index">
   <header class="topbar">
-    <span class="brand" aria-hidden="true">QC</span>
+    <span class="brand"><b aria-hidden="true">QC</b> <span>Quentin Cartier</span></span>
     <nav aria-label="Navigation principale"><a href="index.html" aria-current="page">Accueil</a> <a href="#projets">Projets</a> <a href="contact.html">Contact</a></nav>
   </header>
   <main>
     <section class="hero" aria-labelledby="profile-title">
-      <p class="eyebrow">Ingénierie logicielle</p>
-      <h1 id="profile-title">Quentin Cartier</h1>
-      <p class="lead">Linux, plateformes et outillage développeur.</p>
-      <p>J’ai commencé par le développement en C++. Aujourd’hui, je travaille principalement dans l’ingénierie logicielle et je contribue aux choix d’architecture. Je cherche à rendre les décisions techniques et les outils faciles à comprendre, à vérifier et à reprendre.</p>
+      <div>
+        <p class="eyebrow">Ingénieur logiciel</p>
+        <h1 id="profile-title">Quentin<br>Cartier<span>.</span></h1>
+        <p class="lead">Linux, plateformes et outillage développeur.</p>
+        <p>Du C++ aux pipelines de données, je conçois des outils que d’autres développeurs peuvent comprendre, vérifier et reprendre.</p>
+        <a class="action" href="#projets">Découvrir mes projets <span aria-hidden="true">↓</span></a>
+      </div>
+      <img src="stack.svg" alt="" width="480" height="420">
     </section>
     <section id="projets" class="project-list" aria-labelledby="projects-title" tabindex="-1">
       <h2 id="projects-title">Projets sélectionnés</h2>
       <article class="featured" aria-labelledby="project-title">
-        <p class="eyebrow">Projet sélectionné · Outillage Dreamcast</p>
-        <h3 id="project-title">Savoir quelles versions du code ont servi à compiler</h3>
+        <p class="eyebrow">01 / Outillage Dreamcast</p>
+        <h3 id="project-title">Retracer les sources d’un build Dreamcast</h3>
         <p>Des outils pour faciliter la compilation de jeux et d’applications Dreamcast avec KallistiOS. Un manifeste dans l’image Docker indique quelles révisions des sources ont été observées.</p>
-        <p><a class="action" href="kos.html">Voir l’étude de cas <span aria-hidden="true">→</span></a></p>
+        <p><a class="action" href="kos.html">Voir la fiche Dreamcast <span aria-hidden="true">→</span></a></p>
       </article>
       <article class="featured" aria-labelledby="data-title">
-        <p class="eyebrow">Projet complémentaire · Ingénierie des données</p>
-        <h3 id="data-title">Consolider des données de péage sans décaler les lignes</h3>
+        <p class="eyebrow">02 / Ingénierie des données</p>
+        <h3 id="data-title">Contrôler les données de péage avec Airflow</h3>
         <p>Un exercice Airflow sur trois formats de fichiers. Avant de combiner les lignes par position, le pipeline vérifie que les trois fichiers extraits ont le même nombre de lignes.</p>
-        <p><a class="action" href="airflow.html">Voir l’étude de cas Airflow <span aria-hidden="true">→</span></a></p>
+        <p><a class="action" href="airflow.html">Voir la fiche Airflow <span aria-hidden="true">→</span></a></p>
       </article>
     </section>
     <section class="practice" aria-labelledby="practice-title">
@@ -38,18 +42,19 @@
       <dl>
         <div>
           <dt>Outiller le développement</dt>
-          <dd>Concevoir des outils dont on peut vérifier les résultats et documenter les conditions de reprise.</dd>
+          <dd>Je conçois des outils dont on peut vérifier les résultats et je documente leur prise en main.</dd>
         </div>
         <div>
           <dt>Documenter pour transmettre</dt>
-          <dd>Réécrire la documentation technique pour en faire un support de travail, pas seulement une archive.</dd>
+          <dd>J’ai réécrit la documentation technique pour en faire un support de travail, pas seulement une archive.</dd>
         </div>
         <div>
           <dt>Faire circuler les décisions</dt>
-          <dd>Discuter les choix d’architecture, encourager la revue de code et lancer des réunions techniques.</dd>
+          <dd>Je contribue aux choix d’architecture, j’encourage la revue de code et j’ai lancé des réunions techniques.</dd>
         </div>
       </dl>
     </section>
   </main>
+  <footer><span>Quentin Cartier</span><span>Ingénierie logicielle</span></footer>
 </body>
 </html>
