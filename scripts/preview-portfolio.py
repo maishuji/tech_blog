@@ -65,7 +65,7 @@ def _navigation(filename, lang, projects=False):
     )
 
 
-def _page(filename, lang, title, body_class, main, featured="", source_lang=None):
+def _page(filename, lang, title, body_class, main, featured="", source_lang=None, title_lang=None):
     navigation = _navigation(filename, lang)
     target_style = ""
     if filename == "index.html":
@@ -87,7 +87,7 @@ def _page(filename, lang, title, body_class, main, featured="", source_lang=None
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escape(title)}</title>
+  <title lang="{title_lang or lang}">{escape(title)}</title>
   <link rel="stylesheet" href="{stylesheet}">{target_style}
 </head>
 <body class="{body_class}">
@@ -124,14 +124,14 @@ def build(preview: Path, destination: Path) -> None:
             extra = featured(lang, selection=("frame-budget", "relance-airflow", "controller-check")) if filename == "index.html" else ""
             html = _page(filename, lang, title, Path(filename).stem, main, extra, source_lang="fr")
             (folder / filename).write_text(html, encoding="utf-8")
-        for filename, (title, main) in pages(lang).items():
+        for filename, (title, main, title_lang) in pages(lang).items():
             path = PurePosixPath(filename)
             if (path.is_absolute() or ".." in path.parts or path.suffix != ".html"
                     or path.as_posix() != filename or filename in SOURCE_PAGES or path.parts[0] == "en"):
                 raise ValueError(f"Invalid publication filename: {filename!r}")
             output = folder / path
             output.parent.mkdir(parents=True, exist_ok=True)
-            output.write_text(_page(filename, lang, title, "publications", main), encoding="utf-8")
+            output.write_text(_page(filename, lang, title, "publications", main, title_lang=title_lang), encoding="utf-8")
 
 
 def main():

@@ -48,4 +48,5 @@ class PreviewTests(unittest.TestCase):
                             self.assertTrue((folder / link).is_file(), link)
                 for sample in publications.SAMPLES:
                     text = (folder / f'publication-{sample["id"]}.html').read_text(encoding='utf-8')
+                    self.assertIn(f'<title lang="{sample["lang"]}">{sample["title"]}</title>', text)
                     self.assertIn(f'<p lang="{sample["lang"]}">{sample["body"]}</p>', text)

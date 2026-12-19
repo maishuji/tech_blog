@@ -166,18 +166,18 @@ def _detail(lang, item):
 
 
 def pages(lang):
-    """Return relative filenames mapped to (page title, main HTML fragment)."""
+    """Return relative filenames mapped to (title, main HTML fragment, title language)."""
     labels = LABELS[lang]
     items = _ordered()
     title = labels["publications"]
     index = "publications.html"
-    result = {index: (title, _listing(lang, title, index, items))}
+    result = {index: (title, _listing(lang, title, index, items), lang)}
     for kind, values in FILTERS.items():
         for value in values:
             path = _filter_path(kind, value)
             title = f'{labels["publications"]} — {labels[kind]}: {labels[value]}'
             matches = [item for item in items if item[kind] == value]
-            result[path] = (title, _listing(lang, title, path, matches))
+            result[path] = (title, _listing(lang, title, path, matches), lang)
     for item in items:
-        result[_detail_path(item)] = (item["title"], _detail(lang, item))
+        result[_detail_path(item)] = (item["title"], _detail(lang, item), item["lang"])
     return result
