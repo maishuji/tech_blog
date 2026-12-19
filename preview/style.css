@@ -121,3 +121,52 @@ footer { margin-top: 1rem; border-top: 1px solid var(--line); font-size: .87rem;
   .hero img { max-width: 16rem; }
   .brand span { display: none; }
 }
+
+.languages { gap: .75rem; font-size: .85rem; }
+.languages a[aria-current] { color: var(--lime); font-weight: 700; }
+.site-nav { flex-wrap: wrap; gap: .4rem clamp(.75rem, 2vw, 1.5rem); }
+@media (max-width: 44rem) {
+  .site-nav { order: 2; width: 100%; justify-content: space-between; font-size: .82rem; }
+}
+.publications-featured { margin-top: clamp(2.5rem, 6vw, 5rem); }
+.publication-list, .publication-filters ul { list-style: none; padding: 0; }
+.publication-card { border-top: 1px solid var(--line); padding-block: 1.6rem; }
+.publication-card p { margin: .45rem 0; }
+.publication-card :is(h2,h3) { font-size: clamp(1.35rem, 3vw, 1.85rem); }
+.publication-card .action {
+  display: inline;
+  padding: 0;
+  color: var(--ink);
+  font-size: inherit;
+  background: none;
+}
+.publication-card .action:hover { text-decoration: underline; }
+.publication-byline { font-size: .86rem; color: var(--muted); }
+.publication-filters, .publication-filters ul { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.publication-filters { margin: 2rem 0; }
+.publication-filters :is(ul,p) { margin: 0; }
+.publication-filters p { font-weight: 700; }
+.publication-filters :is(.action,span) {
+  display: inline-block;
+  background: #e0efe7;
+  color: var(--ink);
+  font-size: .9rem;
+  padding: .5rem .75rem;
+  border-radius: .5rem;
+}
+.publication-filters :is(.action:hover,span) { background: var(--ink); color: white; }
+.publication-detail { max-width: 43rem; margin-inline: auto; }
+.publication-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: .5rem 1rem;
+  padding-block: 1rem;
+  border-block: 1px solid var(--line);
+}
+.publication-meta dt { font-weight: bold; }
+.publication-meta dd { margin: 0; }
+
+.publication-filters > div { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+@media (max-width: 44rem) {
+  .publication-filters > div { width: 100%; }
+}
