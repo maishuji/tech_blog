@@ -1,6 +1,6 @@
 # De blog technique à vitrine : plan de livraison
 
-**Proposition pour revue, pas autorisation de déployer.** Objectif du premier jalon : valider en local un parcours où un lecteur comprend le profil, vérifie une réalisation et trouve le contact. La mise en ligne, le domaine, HTTPS et le Raspberry Pi sont reportés et ne bloquent aucun jalon actuel. La collecte automatisée ne fait pas partie du chemin critique. Ce plan définit l’ordre et la recette ; après création, les issues GitHub portent l’avancement réel.
+**Proposition pour revue, pas autorisation de déployer.** Objectif du premier jalon : valider en local un parcours où un lecteur comprend le profil, vérifie une réalisation et trouve le contact. L’hébergeur et le domaine sont choisis ([ADR-01](adr/01-diffusion.md), [#48](https://github.com/maishuji/tech_blog/issues/48)) ; la mise en ligne reste à faire et ne bloque aucun jalon actuel. La collecte automatisée ne fait pas partie du chemin critique. Ce plan définit l’ordre et la recette ; après création, les issues GitHub portent l’avancement réel.
 
 ## Documents de référence
 
