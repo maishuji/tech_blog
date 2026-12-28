@@ -14,7 +14,7 @@ psycopg==3.2.5
 pylint==3.3.4
 pylint-django==2.6.1
 pylint-plugin-utils==0.8.2
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 sqlparse==0.5.3
 tomli==2.2.1
 tomlkit==0.13.2
