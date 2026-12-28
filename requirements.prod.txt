@@ -8,7 +8,7 @@ importlib_metadata==8.6.1
 isort==6.0.1
 Markdown==3.7
 mccabe==0.7.0
-pillow==11.1.0
+pillow==13.0.0
 platformdirs==4.3.6
 psycopg==3.2.5
 pylint==3.3.4
